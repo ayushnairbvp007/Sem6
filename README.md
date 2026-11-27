@@ -1,2 +1,2 @@
-# Sem6
-just for study
+# Focus Study Board
+React + Vite. Run `npm install` then `npm run dev`. For Vercel, upload the project to a GitHub repository, import it in Vercel, choose Vite, build command `npm run build`, output directory `dist`. No environment variables required. Task data and timers are stored in browser localStorage, not synced across devices. Drag tasks or use status dropdown. Doing starts timer; moving out pauses it. Multiple Doing tasks count concurrently. Unit 1 time is an editable suggested slot. Timeline shows study tasks only, gaps are breaks. 
